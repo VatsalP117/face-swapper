@@ -76,7 +76,7 @@ css = """
 }
 """
 
-with gr.Blocks(css=css, title="AI Face Swap") as demo:
+with gr.Blocks(title="AI Face Swap") as demo:
     gr.Markdown("# 🎭 AI Face Swap")
     gr.Markdown(
         "**Step 1:** Upload a source photo → faces are auto-detected and numbered.\n\n"
@@ -134,4 +134,4 @@ with gr.Blocks(css=css, title="AI Face Swap") as demo:
 
 
 if __name__ == "__main__":
-    demo.launch(server_name="0.0.0.0", server_port=7860)
+    demo.launch(server_name="0.0.0.0", server_port=7860, css=css)
